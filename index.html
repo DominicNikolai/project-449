@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>日本の四季 - 縦書きブログ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Inter font is primarily for Latin characters. For Japanese, we rely on system fonts. */
+      body {
+        font-family: 'Yu Gothic', 'Meiryo', 'Hiragino Kaku Gothic ProN',
+          sans-serif;
+        background-color: #f0f4f8; /* Light blue-gray background */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px; /* Add some padding for smaller screens */
+      }
+      .blog-container {
+        /* Enable vertical writing mode: right-to-left columns */
+        writing-mode: vertical-rl;
+        text-orientation: mixed; /* Ensures numbers and Latin text are upright */
+        max-height: 90vh; /* Limit height to prevent excessive scrolling */
+        overflow-y: auto; /* Enable vertical scrolling for long content */
+        padding: 30px 40px;
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        line-height: 2.2; /* Adjust line height for vertical text */
+        font-size: 1.15rem; /* Slightly larger font for readability */
+        color: #333;
+        border: 1px solid #e0e0e0;
+        /* Flex properties for vertical flow */
+        display: flex;
+        flex-direction: column; /* Content flows top-to-bottom within a column */
+        align-items: flex-start; /* Align content to the left within the column */
+      }
+
+      .blog-title {
+        font-size: 2.5rem; /* Larger title */
+        font-weight: bold;
+        margin-bottom: 30px; /* Space after title */
+        border-bottom: 2px solid #3498db; /* Blue underline */
+        padding-bottom: 10px;
+        text-align: right; /* Align title to the right in vertical mode */
+        width: 100%; /* Ensure title takes full width of its column */
+      }
+
+      .blog-section {
+        margin-bottom: 25px; /* Space between sections */
+        display: flex;
+        flex-direction: column; /* Ensure content within section flows vertically */
+        align-items: flex-start;
+      }
+
+      .blog-image {
+        width: 200px; /* Fixed width for the image */
+        height: auto; /* Maintain aspect ratio */
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        margin-top: 20px; /* Space above image */
+        margin-bottom: 20px; /* Space below image */
+        /* For vertical text, images are often placed in their own "column" or flow */
+        /* Using margin-left for spacing when flowing right-to-left */
+        margin-left: 30px; /* Space to the left of the image in vertical flow */
+        object-fit: cover; /* Ensure image covers its area without distortion */
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .blog-container {
+          max-height: 95vh; /* Allow more height on smaller screens */
+          padding: 20px 25px;
+          font-size: 1rem;
+        }
+        .blog-title {
+          font-size: 2rem;
+          margin-bottom: 20px;
+        }
+        .blog-image {
+          width: 150px; /* Smaller image on mobile */
+          margin-left: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="blog-container">
+      <!-- Blog Title -->
+      <h1 class="blog-title">日本の四季折々</h1>
+
+      <!-- Introduction Section -->
+      <div class="blog-section">
+        <p>
+          日本には、はっきりとした四季があります。春、夏、秋、冬、それぞれの季節が独自の美しさと魅力を持っています。このブログでは、日本の四季がもたらす豊かな自然と文化についてご紹介します。
+        </p>
+      </div>
+
+      <!-- Summer Section -->
+      <div class="blog-section">
+        <h2 class="text-xl font-semibold mb-3">夏：祭りの賑わい</h2>
+        <p>
+          夏は、活気に満ちたお祭りや花火大会が各地で開催されます。浴衣を着て夜空を彩る花火を見上げたり、屋台の美味しいものを楽しんだりするのは、夏の醍醐味です。
+        </p>
+        <p>
+          夏の風景は、青い空と海、そして深い緑が特徴的です。特に、夕焼けに染まる海辺の景色は格別です。
+        </p>
+      </div>
+
+      <!-- Image now placed between Summer and Autumn sections -->
+      <div class="blog-section">
+        <img src="assets/bg.jpg" alt="" class="blog-image" />
+      </div>
+
+      <!-- Autumn Section -->
+      <div class="blog-section">
+        <h2 class="text-xl font-semibold mb-3">秋：紅葉の絨毯</h2>
+        <p>
+          秋になると、山々や街路樹が赤や黄色に色づき、美しい紅葉の季節を迎えます。京都や日光など、紅葉の名所には多くの観光客が訪れ、その絶景に魅了されます。
+        </p>
+        <p>
+          食欲の秋でもあり、新米や旬の野菜、果物など、美味しいものがたくさん収穫されます。
+        </p>
+      </div>
+
+      <!-- Winter Section -->
+      <div class="blog-section">
+        <h2 class="text-xl font-semibold mb-3">冬：雪景色と温かい食卓</h2>
+        <p>
+          冬は、地域によっては雪深い景色が広がります。雪が積もった寺社仏閣や温泉地は、幻想的な美しさを見せます。スキーやスノーボードなどのウィンタースポーツも盛んです。
+        </p>
+        <p>
+          寒い冬には、温かい鍋料理やおでんなど、心も体も温まる食事が人々を癒します。
+        </p>
+      </div>
+
+      <!-- Conclusion Section -->
+      <div class="blog-section">
+        <p>
+          日本の四季は、それぞれが異なる表情を見せ、私たちに多くの感動を与えてくれます。自然の移ろいを感じながら、その季節ならではの文化や行事を楽しむことができるのは、日本の大きな魅力の一つと言えるでしょう。
+        </p>
+        <p>ぜひ、あなたも日本の四季を体験してみてください。</p>
+      </div>
+    </div>
+  </body>
+</html>
